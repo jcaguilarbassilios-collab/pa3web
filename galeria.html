@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Burger King Perú - Galería</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      background-color: #f5ecdd;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #f5ecdd;
+    }
+
+    .navbar-brand img {
+      height: 40px;
+    }
+
+    /* Galería */
+    .gallery-section {
+      background-color: #ff882e;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .gallery-section h2 {
+      color: white;
+      font-weight: bold;
+      margin-bottom: 30px;
+    }
+
+    .gallery-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .gallery-item {
+      width: 300px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: background-color 0.3s ease;
+      background-color: white;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: auto;
+    }
+
+    .gallery-item:hover {
+      background-color: #d81e00;
+      color: white;
+    }
+
+    .gallery-item h5 {
+      margin: 15px 0 5px;
+      font-weight: bold;
+    }
+
+    .gallery-item p {
+      margin-bottom: 15px;
+      font-size: 0.95rem;
+    }
+
+    /* Redes sociales */
+    .social-icons {
+      text-align: center;
+      margin: 50px 0 20px;
+    }
+
+    .social-icons a {
+      color: #d81e00;
+      font-size: 1.8rem;
+      margin: 0 15px;
+      transition: transform 0.3s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/Burger King.png" alt="Burger King Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link active" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="video.html">Video</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contactos.html">Contactos</a></li>
+          <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Galería -->
+  <section class="gallery-section">
+    <h2>📸 Galería Flameada</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="img/Foto 1.jpg" alt="Momentos Graciosos">
+        <h5>Momentos Graciosos</h5>
+        <p>Risas entre papas, Whoppers y pedidos inesperados</p>
+      </div>
+      <div class="gallery-item">
+        <img src="img/Foto 2.jpg" alt="Nuestra Historia">
+        <h5>Nuestra Historia</h5>
+        <p>Desde 1954, el fuego nos guía en cada mordida</p>
+      </div>
+      <div class="gallery-item">
+        <img src="img/Foto 3.jpg" alt="Otros Momentos">
+        <h5>Otros Momentos</h5>
+        <p>Sabores, sorpresas y recuerdos que se coronan</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Redes sociales -->
+  <div class="social-icons">
+    <a href="https://www.instagram.com/burgerking_peru/?hl=es" target="_blank"><i class="bi bi-instagram"></i></a>
+    <a href="https://www.facebook.com/BurgerKingPeru" target="_blank"><i class="bi bi-facebook"></i></a>
+    <a href="https://www.tiktok.com/@burgerking_peru?_t=ZM-90h6QLAVrFE&_r=1" target="_blank"><i class="bi bi-tiktok"></i></a>
+  </div>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

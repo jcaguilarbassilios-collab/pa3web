@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Burger King Perú - Inicio</title>
+
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      background-color: #f5ecdd;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    /* Navbar */
+    .navbar {
+      background-color: #f5ecdd;
+    }
+
+    .navbar-brand img {
+      height: 40px;
+    }
+
+    /* Banner */
+    .banner {
+      position: relative;
+      width: 100%;
+      height: 500px;
+      background: url('img/Banner.Jpg') center/cover no-repeat;
+    }
+
+    .banner::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: linear-gradient(to bottom, rgba(0,0,0,0.5), rgba(0,0,0,0.8));
+    }
+
+    .banner-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: white;
+      text-align: center;
+      z-index: 2;
+    }
+
+    .banner-content h1 {
+      font-size: 3rem;
+      font-weight: bold;
+    }
+
+    .social-icons a {
+      color: white;
+      font-size: 1.5rem;
+      margin: 0 10px;
+      transition: transform 0.3s;
+    }
+
+    .social-icons a:hover {
+      transform: scale(1.2);
+    }
+
+    /* Promociones */
+    .promo-section {
+      padding: 50px 0;
+      background-color: #fff;
+      text-align: center;
+    }
+
+    .promo-section h2 {
+      color: #d81e00;
+      margin-bottom: 30px;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      transition: transform 0.3s ease;
+      z-index: 1;
+    }
+
+    .card {
+      transition: transform 0.3s ease;
+    }
+
+    /* Ubicación y horario */
+    .ubicacion-section {
+      background-color: #ff882e;
+      padding: 50px 20px;
+      color: white;
+    }
+
+    .ubicacion-section h2 {
+      font-weight: bold;
+    }
+
+    .ubicacion-section p {
+      font-size: 1.1rem;
+    }
+
+    iframe {
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/Burger King.png" alt="Burger King Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="video.html">Video</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contactos.html">Contactos</a></li>
+          <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Banner -->
+  <div class="banner">
+    <div class="banner-content">
+      <h1>Bienvenido al Reino del Sabor</h1>
+      <p>Descubre el fuego que transforma cada mordida</p>
+      <div class="social-icons mt-3">
+        <a href="https://www.instagram.com/burgerking_peru/?hl=es" target="_blank"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.facebook.com/BurgerKingPeru" target="_blank"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.tiktok.com/@burgerking_peru?_t=ZM-90h6QLAVrFE&_r=1" target="_blank"><i class="bi bi-tiktok"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Promociones -->
+  <section class="promo-section">
+    <h2>🔥 Promociones del Mes</h2>
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="img/Promocion 1.jpg" class="card-img-top" alt="Whopper Combo">
+            <div class="card-body">
+              <h5 class="card-title">Whopper + Papas + Bebida</h5>
+              <p class="card-text">El clásico que nunca falla. Sabor flameado y frescura en cada bocado.</p>
+              <a href="#" class="btn btn-danger">Ordena ahora</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="img/Promocion 2.png" class="card-img-top" alt="Doble Cheeseburger">
+            <div class="card-body">
+              <h5 class="card-title">Doble Cheeseburger</h5>
+              <p class="card-text">Dos capas de sabor, una sola emoción. Ideal para los verdaderos fans.</p>
+              <a href="#" class="btn btn-danger">Descúbrelo</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="img/Promocion 3.png" class="card-img-top" alt="Combo Kids">
+            <div class="card-body">
+              <h5 class="card-title">Combo Kids</h5>
+              <p class="card-text">Diversión y sabor para los más pequeños. ¡Con sorpresa incluida!</p>
+              <a href="#" class="btn btn-danger">Ver más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ubicación y horario -->
+  <section class="ubicacion-section text-center">
+    <h2>📍 Ubicación & Horario</h2>
+    <p>Nos encontramos en Cenco Lima Sur. Abierto todos los días de 10:00 AM a 10:00 PM.</p>
+    <p>Ven a disfrutar de una experiencia flame-grilled con tu familia o amigos. ¡Te esperamos!</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3661.4334655944494!2d-77.01579408962822!3d-12.172763344209212!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105b780f6f25671%3A0xda41dca11a707dd2!2sCenco%20Lima%20Sur!5e1!3m2!1ses-419!2spe!4v1761079444248!5m2!1ses-419!2spe" width="100%" height="450" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

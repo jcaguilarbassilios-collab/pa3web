@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contactos - Burger King</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(to right, #ffcc00, #ff3300);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+    header img {
+      width: 200px;
+    }
+    nav {
+      background-color: #990000;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      display: flex;
+      justify-content: space-around;
+      padding: 30px;
+      flex-wrap: wrap;
+    }
+    .info, .formulario {
+      width: 45%;
+      min-width: 300px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #fff8dc;
+    }
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: left;
+    }
+    form {
+      background-color: #fff8dc;
+      padding: 20px;
+      border-radius: 8px;
+    }
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    button {
+      background-color: #ff3300;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      margin-top: 10px;
+      cursor: pointer;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/Burger King.png" alt="Burger King Logo">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="video.html">Video</a></li>
+          <li class="nav-item"><a class="nav-link" href="Contactos.html">Contactos</a></li>
+          <li class="nav-item"><a class="nav-link" href="Nosotros.html">Nosotros</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <header>
+    <img src="https://pngimg.com/uploads/burger_king/burger_king_PNG15.png" alt="Burger King Logo">
+  </header>
+
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="blog.html">Blog</a>
+    <a href="galeria.html">Galería</a>
+    <a href="video.html">Videos</a>
+    <a href="contactos.html">Contactos</a>
+    <a href="Nosotros.html">Nosotros</a>
+  </nav>
+
+  <section>
+    <div class="info">
+      <h2>Información de Contacto</h2>
+      <table>
+        <tr>
+          <th>Dirección</th>
+          <td>Av. Sabor Real 123 - Lima</td>
+        </tr>
+        <tr>
+          <th>Teléfono</th>
+          <td>+51 987 654 321</td>
+        </tr>
+        <tr>
+          <th>Email</th>
+          <td>contacto@burgerking.pe</td>
+        </tr>
+        <tr>
+          <th>Horario</th>
+          <td>Lunes a Domingo, 10:00 a.m. - 10:00 p.m.</td>
+        </tr>
+      </table>
+    </div>
+
+    <div class="formulario">
+      <h2>Déjanos tu comentario</h2>
+      <form>
+        <label for="nombre">Nombre y Apellido *</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email">
+
+        <label for="Telefono">Telefono *</label>
+        <input type="Telefono" id="Telefono" name="Telefono">
+
+        <label for="comentario">Comentario</label>
+        <textarea id="comentario" name="comentario" rows="4"></textarea>
+
+        <button type="submit">ENVIAR</button>
+      </form>
+    </div>
+  </section>
+
+   <!-- Redes sociales -->
+  <div class="social-icons">
+    <a href="https://www.instagram.com/burgerking_peru/?hl=es" target="_blank"><i class="bi bi-instagram"></i></a>
+    <a href="https://www.facebook.com/BurgerKingPeru" target="_blank"><i class="bi bi-facebook"></i></a>
+    <a href="https://www.tiktok.com/@burgerking_peru?_t=ZM-90h6QLAVrFE&_r=1" target="_blank"><i class="bi bi-tiktok"></i></a>
+  </div>
+
+  <iframe 
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.735681739654!2d-77.02824082502152!3d-12.14509768808786!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8c3b3e2f3b1%3A0x2f2f2f2f2f2f2f2f!2sBurger%20King%20Lima!5e0!3m2!1ses!2spe!4v1660000000000"
+    allowfullscreen=""
+    loading="lazy">
+  </iframe>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+</body>
